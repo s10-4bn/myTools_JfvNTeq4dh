@@ -11,7 +11,7 @@ $(function(){ // 「jQuery(document).ready(function(){})」の省略形
 /* 変更履歴
 */
 
-	var imgRatio_ = "0.24"; 
+	var imgRatio_ = "0.248"; 
 
 	var token_;
 	

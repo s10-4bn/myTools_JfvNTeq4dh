@@ -11,7 +11,7 @@ $(function(){ // 「jQuery(document).ready(function(){})」の省略形
 /* 変更履歴
 */
 
-	var imgRatio_ = "0.37"; // 2026-04-12 追加
+	var imgRatio_ = "0.28"; // 2026-04-12 追加
 
 	var token_;
 	
